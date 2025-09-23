@@ -65,4 +65,5 @@ class Mahasiswa {
         echo "Email : " . $this->email . "<br>";
         echo "Foto : " . $this->foto . "<br>";
     }
+
 }
